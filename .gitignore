@@ -1,0 +1,71 @@
+# Agent-local files
+.codex/
+.claude/
+.agents/
+docs/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.*
+
+# Build and packaging outputs
+build/
+dist/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs and local runtime files
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.swp
+*.swo
+.DS_Store
+
+# Model checkpoints and generated training artifacts
+checkpoints/
+outputs/
+runs/
+wandb/
+mlruns/
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Large local data artifacts
+*.h5ad
+*.h5
+*.hdf5
+*.loom
+*.arrow
+*.parquet
+*.pkl
+*.pickle
+
+# Keep packaged default resources
+!src/digitalbrain/resources/*.json
